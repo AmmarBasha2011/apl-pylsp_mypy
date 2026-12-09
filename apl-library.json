@@ -1,20 +1,20 @@
 {
-  "name": "pylsp_mypy",
-  "package": "pylsp-mypy",
-  "version": "1.0.0",
-  "title": "مكتبة pylsp_mypy — مكتبة pylsp_mypy للغة APL للغة APL",
-  "description": "مكتبة pylsp_mypy للغة APL. كلمات عربية للغة APL تلف حزمة pylsp_mypy.",
-  "entry": "pylsp_mypy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pylsp-mypy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pylsp_mypy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pylsp_mypy"
+ "name": "pylsp_mypy",
+ "package": "pylsp-mypy",
+ "version": "1.0.0",
+ "title": "مكتبة pylsp_mypy للغة APL",
+ "description": "مكتبة pylsp_mypy للغة APL. كلمات عربية للغة APL تلف حزمة pylsp_mypy.",
+ "entry": "pylsp_mypy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pylsp-mypy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pylsp_mypy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pylsp_mypy"
 }
