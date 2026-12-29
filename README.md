@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pylsp_mypy للغة APL
 
 مكتبة pylsp_mypy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pylsp_mypy`.
